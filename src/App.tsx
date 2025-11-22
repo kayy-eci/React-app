@@ -1,8 +1,9 @@
-import ListGroup from "./components/ListGroup";
-
-
 function App() {
-  return <div><ListGroup /></div>;
+  return (
+    <div>
+      <Alert text="Hello World!" />
+    </div>
+  );
 }
 
 export default App;
